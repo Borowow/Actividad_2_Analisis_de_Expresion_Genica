@@ -16,13 +16,17 @@ En el presente repositorio abierto al público, se comparten los ***scripts, mat
     
 ### Metdología    
 El análisis se realizó de la siguiente manera:
-####Control de calidad
+####Control de calidad.
 Se realizó a través de WSL creando un entorno específico donde se realizron los siguientes pasos:
-- Control de calidad usando la herramienta **FastQC**
-- Aunque se observó una buena calidad de los datos, se realizó un filtro usando **Fastp** para calidad entre 20 y 35
+- Control de calidad usando la herramienta **FastQC**.
+- Aunque se observó una buena calidad de los datos, se realizó un filtro usando **Fastp** para calidad entre 20 y 35.
 - Luego se realizó un nuevo control de calidad con **FasQC** y se generó un informe con MultiQC
+####Alineación y Mapeo.
+- Se realizó una correción de emparejamientos de los archivos filtrados con **FastQC** con **Seqkit**.
+- Luego, se alineamiento de las muestras con un transcriptoma de referencia con la función **bwa**, los archivos .sam generados, fueron ordenados y transformados a formato .bam (**Samtools**).
+- Con la herramienta **Qualimap** se generó un reporte de calidad de los alineamientos realizados.
 
-
+####
 
     Todos los informes, resultados, matrices y gráficos generados, se encuentran disponibles en este repositorio.
 
