@@ -14,6 +14,8 @@ En el presente repositorio abierto al público, se comparten los ***scripts, mat
 ### Metdología    
 Inicialmente se realizó un control de calidad,    
 
+___________________________________________________________________________________________________
+[Lis Sipmsons](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRURABDf-gBflvIvKsMiOe-qbxygdXcZaBRPm7AyasvRg&s=10)
 
 ___________________________________________________________________________________________________
       
