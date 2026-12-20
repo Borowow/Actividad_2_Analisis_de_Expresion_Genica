@@ -15,12 +15,24 @@ En el presente repositorio abierto al público, se comparten los ***scripts, mat
 
     
 ### Metdología    
-Inicialmente se realizó un control de calidad,    
+El análisis se realizó de la siguiente manera:
+####Control de calidad
+Se realizó a través de WSL creando un entorno específico donde se realizron los siguientes pasos:
+- Control de calidad usando la herramienta **FastQC**
+- Aunque se observó una buena calidad de los datos, se realizó un filtro usando **Fastp** para calidad entre 20 y 35
+- Luego se realizó un nuevo control de calidad con **FasQC** y se generó un informe con MultiQC
+
+
+
+    Todos los informes, resultados, matrices y gráficos generados, se encuentran disponibles en este repositorio.
+
 
 ___________________________________________________________________________________________________
 <p align="center">
 <img width="389" height="280" alt="images" src="https://github.com/user-attachments/assets/0e204bd5-e7b3-4e61-9061-2f30c14b5c00" />
 </p>
+
+
 
 ___________________________________________________________________________________________________
       
