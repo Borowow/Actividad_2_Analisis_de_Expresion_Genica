@@ -15,7 +15,9 @@ En el presente repositorio abierto al público, se comparten los ***scripts, mat
 Inicialmente se realizó un control de calidad,    
 
 ___________________________________________________________________________________________________
-[Lis Sipmsons](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRURABDf-gBflvIvKsMiOe-qbxygdXcZaBRPm7AyasvRg&s=10)
+[Los Sipmsons](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRURABDf-gBflvIvKsMiOe-qbxygdXcZaBRPm7AyasvRg&s=10)
+<img width="389" height="280" alt="images" src="https://github.com/user-attachments/assets/0e204bd5-e7b3-4e61-9061-2f30c14b5c00" />
+
 
 ___________________________________________________________________________________________________
       
